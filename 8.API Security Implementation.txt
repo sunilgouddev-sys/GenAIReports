@@ -1,0 +1,85 @@
+8.API Security Implementation
+Scenario: Implement comprehensive security for a login REST API to handle data and needs to comply with industry standards. 
+
+Requirement: 
+ - Generate OAuth 2.0/JWT authentication implementation 
+ - Add input validation
+ - Create audit logging for security events 
+
+Evaluation Points: 
+ - Security best practices knowledge 
+ - Input validation implementation 
+ - Audit trail considerations 
+
+Objective:
+Build a secure login system for a web application using Spring Boot as the backend and Angular as the frontend.
+Task is to implement end-to-end security for the Login REST API, following industry standards. The system must:
+Use OAuth 2.0 / JWT for authentication
+Include input validation on both client and server sides
+Generate audit logs for all critical security-related events
+The solution must be secure, user-friendly, and ready for production environments.
+
+Guidelines
+1. OAuth 2.0 / JWT Authentication
+Backend (Spring Boot):
+Implement a JWT-based authentication system.
+On successful login, generate a signed JWT token using a secure secret or RSA keys.
+Protect secured endpoints using a JWT filter/interceptor.
+Configure token expiration and refresh strategy.
+Use Spring Security for role-based access control (RBAC).
+
+Frontend (Angular):
+Send login credentials to the backend via a secure API.
+Store the JWT token securely (e.g., in memory or HttpOnly cookies — avoid localStorage for sensitive apps).
+Use Angular Interceptors to include the JWT in Authorization headers for secured API calls.
+Handle token expiration (auto logout or refresh token logic).
+
+Evaluation Focus:
+Security Best Practices: Proper token generation, storage, and verification
+Standards Compliance: Aligned with OAuth 2.0 and JWT specifications
+
+2. Input Validation
+Backend (Spring Boot):
+Use Bean Validation (@Valid, @NotNull, @Email, etc.) on DTOs
+Reject invalid or malformed login requests gracefully
+Sanitize input to protect against SQL Injection, XSS, etc.
+
+Frontend (Angular):
+Add form validation (required fields, min/max lengths, patterns)
+Show clear error messages to users
+Prevent form submission until valid
+
+Evaluation Focus:
+Input Validation Implementation: Strong server and client-side validation
+Security Best Practices: Preventing injection attacks and invalid data
+
+3. Audit Logging for Security Events
+Backend (Spring Boot):
+Log events like:
+ Successful and failed login attempts
+ JWT token generation and invalidation
+ Suspicious activities (e.g., brute-force attempts)
+Log details: timestamp, user ID, IP address, request origin
+Ensure logs do not contain passwords or full tokens
+Optionally, store logs in a database or external logging tool (e.g., ELK Stack)
+
+Evaluation Focus:
+Audit Trail Considerations: Useful, secure, and compliant logs
+Security Best Practices: Avoid logging sensitive data
+
+Deliverables:
+Category						Expected Output
+Authentication	Spring Boot JWT authentication with secure login endpoint
+Secured APIs	API routes protected using JWT token validation
+Validation		Client (Angular forms) and server-side (DTO validation) input checks
+Audit Logs		Security event logging mechanism (console or persistent)
+Frontend UI		Angular login form with validation and secure token handling
+Testing			Unit or integration tests for:
+
+Login, Token handling, Invalid input
+Protected endpoints |
+| 📄 Documentation | Short README or document explaining:
+JWT authentication flow
+Token structure and expiry
+Validation logic
+Audit logging setup 

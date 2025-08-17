@@ -1,0 +1,69 @@
+7.Legacy System Migration
+Scenario: Write and execute a prompt to regenerate updated versions of the legacy methods to align with the latest application version, ensuring backward compatibility and minimal downtime during migration
+
+Requirement: 
+ - Update configuration files and deprecated API usage 
+ - Handle breaking changes in third-party libraries 
+ - Implement feature flags for gradual migration 
+
+Evaluation Points: 
+ - Migration planning approach 
+ - Risk mitigation strategies 
+ - Backward compatibility handling 
+
+Prompt:
+Objective:
+Task with migrating a legacy claims application to align with the latest platform version, ensuring:
+ Backward compatibility
+ Minimal downtime
+ Safe and gradual rollout of changes
+This migration must address deprecated code, outdated configuration, and breaking changes in third-party dependencies, while introducing feature flags for controlled deployment.
+
+Guidelines:
+Each section below outlines what needs to be implemented and the evaluation areas you’ll be assessed on.
+1. Update Legacy Configuration and API Usage
+Refactor or replace deprecated methods, classes, or APIs
+Update configuration files to match the latest format or structure (e.g., environment variables, YAML/JSON changes)
+Ensure updated code is compatible with existing modules
+
+Evaluation Focus:
+Migration Planning: How well you document what was changed and why
+Backward Compatibility: Existing integrations and functionality must continue to work
+
+2. Handle Breaking Changes in Third-Party Libraries
+Identify and resolve breaking changes introduced by updated third-party libraries (e.g., signature changes, removed APIs)
+Ensure unit and integration tests cover edge cases and regressions
+Document any replaced or substituted libraries
+
+Evaluation Focus:
+Risk Mitigation: Steps taken to avoid disruption due to third-party updates
+Migration Planning: Clear explanation of dependency upgrade and resolution strategy
+
+3.Implement Feature Flags for Gradual Rollout
+Introduce feature toggles to control access to new logic
+Allow safe rollback to legacy behavior if issues are detected
+Support targeted rollout to selected users/groups (e.g., via environment, config, or user ID)
+
+Evaluation Focus:
+Risk Mitigation: Limiting exposure using toggles
+Backward Compatibility: Legacy and updated features coexist during migration
+
+4. Monitor and Measure Migration Impact
+Create a /metrics or equivalent endpoint to expose:
+API latency
+DB query duration
+Cache hit/miss ratio
+Request volume
+Integrate metrics with Prometheus, Grafana, or a similar observability tool
+
+Evaluation Focus:
+Monitoring Approach: Quality and relevance of metrics for assessing performance and migration impact
+
+Deliverables:
+Category				     	Deliverable
+Updated Code	Refactored legacy methods and configuration files
+Feature Flags	Toggle-based control logic for migrated features
+Tests			Unit and integration tests for updated and legacy paths
+Documentation	Migration plan, rollback strategy, and dependency change log
+Metrics			/metrics endpoint and Prometheus/Grafana-compatible metrics
+Bonus 			Rollback script, CI/CD pipeline integration, migration checklist

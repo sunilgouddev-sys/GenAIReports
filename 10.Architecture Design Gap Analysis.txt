@@ -1,0 +1,68 @@
+10.Architecture Design Gap Analysis
+Scenario: Create a prompt to generate report to evaluate existing system architecture and identify design gaps, technical debt, and improvement opportunities. Execute this prompt to generate report of architecture gap in the code files generated above.
+
+Requirements: 
+ - Identify scalability bottlenecks and security vulnerabilities 
+ - Recommend modernization strategies and technology updates 
+ - Produce prioritized improvement roadmap
+
+Expected Output: 
+ - Comprehensive architecture analysis report 
+ - Clear evaluation criteria definition 
+ - Priority-based recommendation system 
+
+Evaluation Points: 
+ - Architecture assessment methodology
+ - Technical debt identification approach 
+ - Improvement prioritization logic 
+
+Prompt:
+Objective:
+Generate a detailed Architecture Design Gap Analysis Report for an existing system by evaluating its scalability, security posture, and technical debt. Identify gaps in architectural design, recommend modernization strategies, and produce a priority-based roadmap for improvements.
+
+Guidelines:
+1. Architecture Evaluation Areas:
+Scalability:
+Identify single points of failure, synchronous bottlenecks, and horizontal scaling limitations.
+Evaluate database and service layer scalability models.
+
+Security:
+Identify potential vulnerabilities (e.g., lack of auth/authorization, insecure APIs, data exposure).
+Evaluate encryption, secrets management, and secure communication practices.
+
+Resilience & Availability:
+Assess redundancy, failover mechanisms, circuit breakers, retry strategies.
+
+Maintainability & Technical Debt:
+Identify legacy components, hard-coded configurations, monolithic structures, and lack of modularity.
+Highlight outdated libraries, lack of automated tests, poor documentation.
+
+2. Recommendations:
+Propose modernization strategies: cloud-native adoption, microservices transition, event-driven designs, CI/CD improvements.
+Suggest technology upgrades: language versions, frameworks, database engines, logging and observability tools.
+
+3. Prioritization Logic:
+Classify each gap as:
+ Critical – Immediate security/scalability impact
+ High – Major risk or inefficiency
+ Medium – Noticeable improvement opportunity
+ Low – Technical enhancement, not urgent
+Prioritize based on: Business impact, Risk level, Complexity of implementation, Cost vs. benefit
+
+Evaluation Criteria:
+		Criterion								Description
+Assessment Methodology				Does the report follow a structured, defensible architecture evaluation process?
+Gap & Risk Identification			Are scalability, security, and maintainability issues correctly surfaced?
+Technical Debt Clarity				Are codebase limitations or obsolete components clearly identified?
+Recommendation Prioritization		Are improvements logically prioritized and justified?
+Modernization Relevance				Are proposed strategies aligned with current best practices?
+
+Deliverables:
+Architecture Gap Analysis 
+System Overview
+Architecture Evaluation (by category: scalability, security, maintainability)
+Identified Design Gaps (with severity and impact)
+Technical Debt Overview
+Modernization Recommendations
+Prioritized Improvement Roadmap (with timelines and effort levels)
+Evaluation Criteria Table - Used to justify gap identification and prioritization decisions.

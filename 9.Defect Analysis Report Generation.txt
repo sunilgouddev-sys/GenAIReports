@@ -1,0 +1,74 @@
+9.Defect Analysis Report Generation
+Scenario: Generate a comprehensive prompt to create automated defect analysis reports from bug tracking system data. Execute this prompt to generate report of defects in the code files generated above.
+
+Requirement: 
+ - Generate insights on root causes and recurring issues 
+ - Produce recommendations for quality improvement 
+ - Include severity distribution and resolution time analysis 
+ - Format output as executive summary with actionable insights 
+
+Expected Output: 
+ - Clear instructions for data analysis 
+ - Specific formatting requirements 
+ - Business value-focused reporting 
+
+Evaluation Points: 
+ - Business context understanding 
+ - Report structure definition 
+ - Actionable insights focus 
+
+Prompt:
+Objective:
+Produce a comprehensive executive summary report based on data from a bug tracking system. The report should uncover root causes, identify recurring issues, analyze severity distribution and resolution timelines, and provide actionable recommendations to improve software quality and engineering efficiency.
+
+The output should be business-friendly, designed for engineering leadership, quality assurance managers, and product stakeholders.
+
+Guidelines:
+1. Data Analysis Focus Areas:
+Defect Volume & Distribution: Analyze by severity (e.g., Critical, Major, Minor) and breakdown by module, code file, or component.
+Recurring Issues: Identify files or components with repeated defects and group defects by root cause categories (e.g., logic error, UI flaw, integration issue).
+Resolution Timelines: Compute average, median, and outlier resolution times and correlate resolution time with severity and affected area.
+Developer/Team Metrics: Analyze resolution performance per developer or team (if applicable).
+
+2. Root Cause Analysis:
+Use available fields or summaries to categorize causes.
+Surface trends (e.g., frequent regression bugs or design issues).
+Highlight code/process bottlenecks contributing to defects.
+
+3. Recommendations:
+Based on patterns, suggest quality improvements:
+Code review enhancements
+Test coverage expansion
+Training opportunities
+Requirement clarification practices
+
+4. Formatting Requirements:
+Executive-style summary (1–2 pages max excluding appendices)
+Use clear headings and bullet points
+Include visual elements (e.g., pie charts, bar graphs, heatmaps)
+Professional, concise language for business and technical audiences
+
+Evaluation Points:
+		Criterion											Description
+Business Context Understanding		Does the report link defects to business or delivery impact?
+Insight Quality						Are root causes and recurring issues clearly identified and explained?
+Recommendations Value				Are the suggestions feasible, relevant, and impactful for quality improvement?
+Report Structure & Clarity			Is the report well-organized, visually clear, and easy to consume?
+Actionability						Are insights framed in a way that teams can act upon immediately?
+
+Deliverables:
+1. Executive Summary Report (Main Deliverable):
+Overview of Defect Trends
+Severity Distribution Analysis
+Resolution Time Analysis
+Root Cause & Recurrence Patterns
+Recommendations for Quality Improvement
+
+2. Visual Elements (Embedded or Attached):
+Pie chart of defect severities
+Bar/line chart of resolution time by severity
+Heatmap of defects by module or file (if applicable)
+
+3. Appendix (Optional):
+List of top 10 recurring defects or slowest-resolving bugs
+Raw data summaries or links to dashboards (if available)

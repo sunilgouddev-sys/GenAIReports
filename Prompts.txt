@@ -1,0 +1,520 @@
+1.RESTful API Generation 
+Use Case: Create a RESTful API login controller/Screen for a user login entity in a web application.  
+ 
+Requirement: 
+ - Generate a login controller/Screen with CRUD operations/buttons (GET, POST, PUT, DELETE)  
+ - Include proper HTTP status codes and response handling  
+ - Add input validation and error handling  
+ - Include appropriate HTTP method annotations  
+
+Evaluation Points:  
+ - Prompt clarity and specificity  
+ - Complete CRUD implementation  
+ - Proper HTTP conventions  
+ - Error handling implementation  
+ 
+Prompt Used: 
+Objective:
+//Create a RESTful API login controller/Screen for a user login entity in a web application. 
+//using practical, production-ready standards
+
+Guideline:
+//Generate a full-stack login screen with CRUD functionality. 
+//The backend should include a spring controller with proper HTTP method annotations (GET, POST, PUT, DELETE), input validation and error handling using spring, and return appropriate HTTP status codes. 
+//The frontend should have a simple UI to call each CRUD operation using buttons (Create, Read, Update, Delete) and display the response. 
+//Add to the current project
+
+Deliverables:
+// clean and concise executable ready to run application
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+2.Business Service Layer Implementation
+Use Case: Develop a login service for user authentication and authorization.  
+ 
+Requirement:  
+ - Create a Service with login, logout, and token validation methods  
+ - Include user role-based authorization checks  
+ - Handle common authentication exceptions  
+
+Evaluation Points:  
+ - Security best practices  
+ - Clean code structure  
+ - Exception handling  
+ - Business logic separation 
+ 
+Prompt Used: 
+Objective:
+//Develop a login service for user authentication and authorization.
+//use Security best practices, production-ready java coding standards, maintainable code
+
+Guideline:
+//Create a java spring boot LoginController, LoginService, LoginRepository with login, logout, and token validation methods 
+//Include user role-based authorization checks with clear package differentiation with layers and Business logic separation
+//Handle common authentication exception handling, spring security and save credentials in h2 database
+//The frontend should have a standard UI for login, landing page with header body footer and logout screens with css and form field validations
+//Add all the required dependencies in pom.xml file
+//Add to the current context
+
+Deliverables:
+//clean and concise executable ready to run application
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+3.External API Integration Service 
+Use Case: Build a service to integrate with a third-party API 
+ 
+Requirement: 
+ - Create a Service using prompts 
+ - Implement methods for payment processing, refunds, and status checks  
+ - Add proper HTTP client configuration with timeout and retry logic  
+ - Include response mapping and error handling for API failures  
+ - Implement proper logging for audit trails  
+
+Evaluation Points:  
+ - HTTP client implementation  
+ - Error handling and resilience  
+ - Response mapping accuracy  
+ - Logging and monitoring considerations  
+
+Prompt Used:
+Objective:
+//Develop a service to integrate with a third-party API
+//use production-ready java coding standards, maintainable code
+
+Guideline:
+//Create a java spring boot service to integrate with a third-party API with methods for payment processing, refunds, and status checks 
+//Include proper HTTP client configuration with timeout, retry logic, response mapping and error handling for API failures
+//Implement proper logging for audit trails
+//evaluate HTTP client implementation, Error handling and resilience, Response mapping accuracy, Logging and monitoring considerations
+//Add to the current context
+
+Deliverables:
+//clean and concise executable ready to run application
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+4.Generic Exception Handler 
+Use Case: Design a global exception handling mechanism for a web application.  
+ 
+Requirement: 
+ - Create a centralized exception handler that catches different types of exceptions  
+ - Map exceptions to appropriate HTTP status codes and user-friendly messages  
+ - Include logging for debugging purposes  
+ - Handle validation errors, business logic exceptions, and system errors  
+ - Provide consistent error response format 
+
+Evaluation Points: 
+ - Exception hierarchy understanding  
+ - Centralized error handling approach  
+ - User experience considerations  
+ - Debugging and monitoring support  
+
+
+Prompt Used:
+Objective:
+//Design a global exception handling mechanism for a web application.
+//use java coding standards, maintainable code
+
+Guideline:
+//Create centralized exception handler that catches different types of exceptions that maps appropriate HTTP status codes
+//Include logging for debugging and monitoring purposes
+//Handle validation errors, business logic exceptions, and system errors
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+5. Generic API Response Wrapper 
+Use Case: Implement a standardized API response structure for consistent client communication.  
+ 
+Requirement: 
+ - Create a generic response wrapper class that can handle success and error responses from any third-party API  
+ - Include metadata like timestamp, request ID, and pagination info  
+ - Support different data types (single objects, collections, primitive types)  
+ - Add builder pattern for easy response construction  
+ - Include response status indicators and error codes  
+
+Evaluation Points:  
+ - Generic type implementation  
+ - Consistency in API design  
+ - Builder pattern usage  
+
+Prompt Used:
+Objective:
+//Implement a Generic API Response Wrapper.
+//use java coding standards, maintainable code with clean architecture best practices
+
+Guideline:
+//1. Implement sprint boot application with generic controller builder pattern, service, repository layers 
+//2. Create a generic response wrapper class that can handle success and error responses from any third-party API
+//3. Include metadata like timestamp, request ID, and pagination info
+//4. Support different data types (single objects, collections, primitive types) and add builder pattern for easy response construction  
+//5. Include response status indicators and error handling codes  
+//6. Apply proper request mapping, validation, consistent API design by using h2 database with sample tables and data
+
+Evaluation Points:  
+//Generic type implementation  
+//Consistency in API design  
+//Builder pattern usage 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+6.Performance Optimization Challenge
+Scenario: Your claims application is experiencing slow response times during peak hours and users are complaining about page load times. 
+
+Requirement:
+ - Implement caching strategies for frequently accessed data.
+ - Implement pagination and lazy loading
+ - Create monitoring endpoints to track performance metrics 
+
+Evaluation Points: 
+ - Problem identification skills 
+ - Database optimization techniques 
+ - Caching strategy implementation 
+ - Performance monitoring approach
+
+Prompt:
+Objectives:
+1.Caching Strategies:
+Identify frequently accessed data
+Implement caching (e.g., Redis or in-memory)
+Define TTL, cache invalidation, and refresh logic
+
+2.Pagination & Lazy Loading:
+Apply pagination to large datasets (e.g., claims list)
+Use lazy loading for non-critical or detailed data
+Reduce payload sizes and improve load times
+
+3.Monitoring Endpoints:
+Create endpoints (e.g., /metrics) to expose:
+ API latency
+ DB query duration
+ Cache hits/misses
+ Request volume
+Ensure compatibility with Prometheus, Grafana, or other tools
+
+Evaluation Criteria:
+			Area							Key Focus
+ Problem Identification	Diagnosing root causes using profiling or logs
+ Database Optimization	Efficient querying, indexing, and performance tuning
+ Caching Implementation	Effective use of caching with proper lifecycle management
+ Monitoring Approach		Metrics exposure, observability, and proactive monitoring
+
+Expected Deliverables:
+Code Changes or Pseudocode for:
+ Caching layer implementation
+ Paginated API response structure
+ Lazy loading integration (frontend if applicable)
+ Monitoring endpoints or metrics instrumentation
+
+Short Report / README outlining:
+ Identified bottlenecks
+ Optimization strategies implemented
+ Before/after performance impact (if measurable)
+ Dashboard or logs showing performance metrics
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+7.Legacy System Migration
+Scenario: Write and execute a prompt to regenerate updated versions of the legacy methods to align with the latest application version, ensuring backward compatibility and minimal downtime during migration
+
+Requirement: 
+ - Update configuration files and deprecated API usage 
+ - Handle breaking changes in third-party libraries 
+ - Implement feature flags for gradual migration 
+
+Evaluation Points: 
+ - Migration planning approach 
+ - Risk mitigation strategies 
+ - Backward compatibility handling 
+
+Prompt:
+Objective:
+Task with migrating a legacy claims application to align with the latest platform version, ensuring:
+ Backward compatibility
+ Minimal downtime
+ Safe and gradual rollout of changes
+This migration must address deprecated code, outdated configuration, and breaking changes in third-party dependencies, while introducing feature flags for controlled deployment.
+
+Guidelines:
+Each section below outlines what needs to be implemented and the evaluation areas you’ll be assessed on.
+1. Update Legacy Configuration and API Usage
+Refactor or replace deprecated methods, classes, or APIs
+Update configuration files to match the latest format or structure (e.g., environment variables, YAML/JSON changes)
+Ensure updated code is compatible with existing modules
+
+Evaluation Focus:
+Migration Planning: How well you document what was changed and why
+Backward Compatibility: Existing integrations and functionality must continue to work
+
+2. Handle Breaking Changes in Third-Party Libraries
+Identify and resolve breaking changes introduced by updated third-party libraries (e.g., signature changes, removed APIs)
+Ensure unit and integration tests cover edge cases and regressions
+Document any replaced or substituted libraries
+
+Evaluation Focus:
+Risk Mitigation: Steps taken to avoid disruption due to third-party updates
+Migration Planning: Clear explanation of dependency upgrade and resolution strategy
+
+3.Implement Feature Flags for Gradual Rollout
+Introduce feature toggles to control access to new logic
+Allow safe rollback to legacy behavior if issues are detected
+Support targeted rollout to selected users/groups (e.g., via environment, config, or user ID)
+
+Evaluation Focus:
+Risk Mitigation: Limiting exposure using toggles
+Backward Compatibility: Legacy and updated features coexist during migration
+
+4. Monitor and Measure Migration Impact
+Create a /metrics or equivalent endpoint to expose:
+API latency
+DB query duration
+Cache hit/miss ratio
+Request volume
+Integrate metrics with Prometheus, Grafana, or a similar observability tool
+
+Evaluation Focus:
+Monitoring Approach: Quality and relevance of metrics for assessing performance and migration impact
+
+Deliverables:
+Category				     	Deliverable
+Updated Code	Refactored legacy methods and configuration files
+Feature Flags	Toggle-based control logic for migrated features
+Tests			Unit and integration tests for updated and legacy paths
+Documentation	Migration plan, rollback strategy, and dependency change log
+Metrics			/metrics endpoint and Prometheus/Grafana-compatible metrics
+Bonus 			Rollback script, CI/CD pipeline integration, migration checklist
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+8.API Security Implementation
+Scenario: Implement comprehensive security for a login REST API to handle data and needs to comply with industry standards. 
+
+Requirement: 
+ - Generate OAuth 2.0/JWT authentication implementation 
+ - Add input validation
+ - Create audit logging for security events 
+
+Evaluation Points: 
+ - Security best practices knowledge 
+ - Input validation implementation 
+ - Audit trail considerations 
+
+Objective:
+Build a secure login system for a web application using Spring Boot as the backend and Angular as the frontend.
+Task is to implement end-to-end security for the Login REST API, following industry standards. The system must:
+Use OAuth 2.0 / JWT for authentication
+Include input validation on both client and server sides
+Generate audit logs for all critical security-related events
+The solution must be secure, user-friendly, and ready for production environments.
+
+Guidelines
+1. OAuth 2.0 / JWT Authentication
+Backend (Spring Boot):
+Implement a JWT-based authentication system.
+On successful login, generate a signed JWT token using a secure secret or RSA keys.
+Protect secured endpoints using a JWT filter/interceptor.
+Configure token expiration and refresh strategy.
+Use Spring Security for role-based access control (RBAC).
+
+Frontend (Angular):
+Send login credentials to the backend via a secure API.
+Store the JWT token securely (e.g., in memory or HttpOnly cookies — avoid localStorage for sensitive apps).
+Use Angular Interceptors to include the JWT in Authorization headers for secured API calls.
+Handle token expiration (auto logout or refresh token logic).
+
+Evaluation Focus:
+Security Best Practices: Proper token generation, storage, and verification
+Standards Compliance: Aligned with OAuth 2.0 and JWT specifications
+
+2. Input Validation
+Backend (Spring Boot):
+Use Bean Validation (@Valid, @NotNull, @Email, etc.) on DTOs
+Reject invalid or malformed login requests gracefully
+Sanitize input to protect against SQL Injection, XSS, etc.
+
+Frontend (Angular):
+Add form validation (required fields, min/max lengths, patterns)
+Show clear error messages to users
+Prevent form submission until valid
+
+Evaluation Focus:
+Input Validation Implementation: Strong server and client-side validation
+Security Best Practices: Preventing injection attacks and invalid data
+
+3. Audit Logging for Security Events
+Backend (Spring Boot):
+Log events like:
+ Successful and failed login attempts
+ JWT token generation and invalidation
+ Suspicious activities (e.g., brute-force attempts)
+Log details: timestamp, user ID, IP address, request origin
+Ensure logs do not contain passwords or full tokens
+Optionally, store logs in a database or external logging tool (e.g., ELK Stack)
+
+Evaluation Focus:
+Audit Trail Considerations: Useful, secure, and compliant logs
+Security Best Practices: Avoid logging sensitive data
+
+Deliverables:
+Category						Expected Output
+Authentication	Spring Boot JWT authentication with secure login endpoint
+Secured APIs	API routes protected using JWT token validation
+Validation		Client (Angular forms) and server-side (DTO validation) input checks
+Audit Logs		Security event logging mechanism (console or persistent)
+Frontend UI		Angular login form with validation and secure token handling
+Testing			Unit or integration tests for:
+
+Login
+Token handling
+Invalid input
+Protected endpoints |
+| 📄 Documentation | Short README or document explaining:
+JWT authentication flow
+Token structure and expiry
+Validation logic
+Audit logging setup 
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+9.Defect Analysis Report Generation
+Scenario: Generate a comprehensive prompt to create automated defect analysis reports from bug tracking system data. Execute this prompt to generate report of defects in the code files generated above.
+
+Requirement: 
+ - Generate insights on root causes and recurring issues 
+ - Produce recommendations for quality improvement 
+ - Include severity distribution and resolution time analysis 
+ - Format output as executive summary with actionable insights 
+
+Expected Output: 
+ - Clear instructions for data analysis 
+ - Specific formatting requirements 
+ - Business value-focused reporting 
+
+Evaluation Points: 
+ - Business context understanding 
+ - Report structure definition 
+ - Actionable insights focus 
+
+Prompt:
+Objective:
+Produce a comprehensive executive summary report based on data from a bug tracking system. The report should uncover root causes, identify recurring issues, analyze severity distribution and resolution timelines, and provide actionable recommendations to improve software quality and engineering efficiency.
+
+The output should be business-friendly, designed for engineering leadership, quality assurance managers, and product stakeholders.
+
+Guidelines:
+1. Data Analysis Focus Areas:
+Defect Volume & Distribution: Analyze by severity (e.g., Critical, Major, Minor) and breakdown by module, code file, or component.
+Recurring Issues: Identify files or components with repeated defects and group defects by root cause categories (e.g., logic error, UI flaw, integration issue).
+Resolution Timelines: Compute average, median, and outlier resolution times and correlate resolution time with severity and affected area.
+Developer/Team Metrics: Analyze resolution performance per developer or team (if applicable).
+
+2. Root Cause Analysis:
+Use available fields or summaries to categorize causes.
+Surface trends (e.g., frequent regression bugs or design issues).
+Highlight code/process bottlenecks contributing to defects.
+
+3. Recommendations:
+Based on patterns, suggest quality improvements:
+Code review enhancements
+Test coverage expansion
+Training opportunities
+Requirement clarification practices
+
+4. Formatting Requirements:
+Executive-style summary (1–2 pages max excluding appendices)
+Use clear headings and bullet points
+Include visual elements (e.g., pie charts, bar graphs, heatmaps)
+Professional, concise language for business and technical audiences
+
+Evaluation Points:
+		Criterion											Description
+Business Context Understanding		Does the report link defects to business or delivery impact?
+Insight Quality						Are root causes and recurring issues clearly identified and explained?
+Recommendations Value				Are the suggestions feasible, relevant, and impactful for quality improvement?
+Report Structure & Clarity			Is the report well-organized, visually clear, and easy to consume?
+Actionability						Are insights framed in a way that teams can act upon immediately?
+
+Deliverables:
+1. Executive Summary Report (Main Deliverable):
+Overview of Defect Trends
+Severity Distribution Analysis
+Resolution Time Analysis
+Root Cause & Recurrence Patterns
+Recommendations for Quality Improvement
+
+2. Visual Elements (Embedded or Attached):
+Pie chart of defect severities
+Bar/line chart of resolution time by severity
+Heatmap of defects by module or file (if applicable)
+
+3. Appendix (Optional):
+List of top 10 recurring defects or slowest-resolving bugs
+Raw data summaries or links to dashboards (if available)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+10.Architecture Design Gap Analysis
+Scenario: Create a prompt to generate report to evaluate existing system architecture and identify design gaps, technical debt, and improvement opportunities. Execute this prompt to generate report of architecture gap in the code files generated above.
+
+Requirements: 
+ - Identify scalability bottlenecks and security vulnerabilities 
+ - Recommend modernization strategies and technology updates 
+ - Produce prioritized improvement roadmap
+
+Expected Output: 
+ - Comprehensive architecture analysis report 
+ - Clear evaluation criteria definition 
+ - Priority-based recommendation system 
+
+Evaluation Points: 
+ - Architecture assessment methodology
+ - Technical debt identification approach 
+ - Improvement prioritization logic 
+
+Prompt:
+Objective:
+Generate a detailed Architecture Design Gap Analysis Report for an existing system by evaluating its scalability, security posture, and technical debt. Identify gaps in architectural design, recommend modernization strategies, and produce a priority-based roadmap for improvements.
+
+Guidelines:
+1. Architecture Evaluation Areas:
+Scalability:
+Identify single points of failure, synchronous bottlenecks, and horizontal scaling limitations.
+Evaluate database and service layer scalability models.
+
+Security:
+Identify potential vulnerabilities (e.g., lack of auth/authorization, insecure APIs, data exposure).
+Evaluate encryption, secrets management, and secure communication practices.
+
+Resilience & Availability:
+Assess redundancy, failover mechanisms, circuit breakers, retry strategies.
+
+Maintainability & Technical Debt:
+Identify legacy components, hard-coded configurations, monolithic structures, and lack of modularity.
+Highlight outdated libraries, lack of automated tests, poor documentation.
+
+2. Recommendations:
+Propose modernization strategies: cloud-native adoption, microservices transition, event-driven designs, CI/CD improvements.
+Suggest technology upgrades: language versions, frameworks, database engines, logging and observability tools.
+
+3. Prioritization Logic:
+Classify each gap as:
+ Critical – Immediate security/scalability impact
+ High – Major risk or inefficiency
+ Medium – Noticeable improvement opportunity
+ Low – Technical enhancement, not urgent
+Prioritize based on: Business impact, Risk level, Complexity of implementation, Cost vs. benefit
+
+Evaluation Criteria:
+		Criterion								Description
+Assessment Methodology				Does the report follow a structured, defensible architecture evaluation process?
+Gap & Risk Identification			Are scalability, security, and maintainability issues correctly surfaced?
+Technical Debt Clarity				Are codebase limitations or obsolete components clearly identified?
+Recommendation Prioritization		Are improvements logically prioritized and justified?
+Modernization Relevance				Are proposed strategies aligned with current best practices?
+
+Deliverables:
+Architecture Gap Analysis 
+System Overview
+Architecture Evaluation (by category: scalability, security, maintainability)
+Identified Design Gaps (with severity and impact)
+Technical Debt Overview
+Modernization Recommendations
+Prioritized Improvement Roadmap (with timelines and effort levels)
+Evaluation Criteria Table - Used to justify gap identification and prioritization decisions.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------

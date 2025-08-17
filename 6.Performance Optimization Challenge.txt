@@ -1,0 +1,54 @@
+6.Performance Optimization Challenge
+6.Performance Optimization Challenge
+Scenario: Your claims application is experiencing slow response times during peak hours and users are complaining about page load times. 
+
+Requirement:
+ - Implement caching strategies for frequently accessed data.
+ - Implement pagination and lazy loading
+ - Create monitoring endpoints to track performance metrics 
+
+Evaluation Points: 
+ - Problem identification skills 
+ - Database optimization techniques 
+ - Caching strategy implementation 
+ - Performance monitoring approach
+
+Prompt:
+Objectives:
+1.Caching Strategies:
+Identify frequently accessed data
+Implement caching (e.g., Redis or in-memory)
+Define TTL, cache invalidation, and refresh logic
+
+2.Pagination & Lazy Loading:
+Apply pagination to large datasets (e.g., claims list)
+Use lazy loading for non-critical or detailed data
+Reduce payload sizes and improve load times
+
+3.Monitoring Endpoints:
+Create endpoints (e.g., /metrics) to expose:
+ API latency
+ DB query duration
+ Cache hits/misses
+ Request volume
+Ensure compatibility with Prometheus, Grafana, or other tools
+
+Evaluation Criteria:
+			Area							Key Focus
+ Problem Identification	Diagnosing root causes using profiling or logs
+ Database Optimization	Efficient querying, indexing, and performance tuning
+ Caching Implementation	Effective use of caching with proper lifecycle management
+ Monitoring Approach		Metrics exposure, observability, and proactive monitoring
+
+Expected Deliverables:
+Code Changes or Pseudocode for:
+ Caching layer implementation
+ Paginated API response structure
+ Lazy loading integration (frontend if applicable)
+ Monitoring endpoints or metrics instrumentation
+
+Short Report / README outlining:
+ Identified bottlenecks
+ Optimization strategies implemented
+ Before/after performance impact (if measurable)
+ Dashboard or logs showing performance metrics
